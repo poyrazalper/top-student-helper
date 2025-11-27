@@ -1,0 +1,48 @@
+[
+  {
+    "section": "Math",
+    "topic": "Linear Equations",
+    "difficulty": "easy",
+    "question": "If 3x - 5 = 16, what is the value of x?",
+    "choices": ["5", "6", "7", "8"],
+    "answer": 2,
+    "explanation": "Her iki tarafa 5 ekleyip 3'e böldüğümüzde x = 7 olur."
+  },
+  {
+    "section": "Math",
+    "topic": "Functions",
+    "difficulty": "medium",
+    "question": "f(x) = 2x^2 - 3x + 4 ise f(-1) kaçtır?",
+    "choices": ["-1", "3", "5", "9"],
+    "answer": 3,
+    "explanation": "2(-1)^2 - 3(-1) + 4 = 2 + 3 + 4 = 9, yani doğru cevap dördüncü şıkta yer alır." 
+  },
+  {
+    "section": "Reading & Writing",
+    "topic": "Command of Evidence",
+    "difficulty": "medium",
+    "question": "Paragrafın ana argümanını en iyi destekleyen ifade hangisidir?",
+    "choices": [
+      "Yazarın kişisel deneyimleri",
+      "Bağımsız araştırma bulguları",
+      "Karşıt görüşlerin örnekleri",
+      "Tarihsel bağlam açıklaması"
+    ],
+    "answer": 1,
+    "explanation": "Soru ana argümanı desteklemeyi sorduğunda en güçlü kanıt bağımsız araştırma bulgularıdır."
+  },
+  {
+    "section": "Reading & Writing",
+    "topic": "Transitions",
+    "difficulty": "hard",
+    "question": "Aşağıdaki seçeneklerden hangisi fikirler arasında uygun bir geçiş sağlar?",
+    "choices": [
+      "Buna rağmen",
+      "Öncelikle",
+      "Buna ek olarak",
+      "Sonuç olarak"
+    ],
+    "answer": 2,
+    "explanation": "Soruda devam eden fikirleri bağlamak gerektiği belirtiliyorsa 'Buna ek olarak' en akıcı geçiştir."
+  }
+]
