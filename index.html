@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top Student Helper</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Top Student Helper</h1>
+      <p>Personalized guidance for your university applications.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="auth" class="card">
+      <div class="auth-tabs">
+        <button id="loginTab" class="active" type="button">Log In</button>
+        <button id="signupTab" type="button">Sign Up</button>
+      </div>
+
+      <form id="loginForm" class="form active" novalidate>
+        <label>
+          Email
+          <input type="email" id="loginEmail" required placeholder="you@example.com" />
+        </label>
+        <label>
+          Password
+          <input type="password" id="loginPassword" required placeholder="••••••••" />
+        </label>
+        <button type="submit">Log In</button>
+      </form>
+
+      <form id="signupForm" class="form" novalidate>
+        <label>
+          Username
+          <input type="text" id="signupUsername" required placeholder="StudentHero" />
+        </label>
+        <label>
+          Email
+          <input type="email" id="signupEmail" required placeholder="you@example.com" />
+        </label>
+        <label>
+          Password
+          <input type="password" id="signupPassword" required placeholder="Create a strong password" />
+        </label>
+        <ul id="passwordTips">
+          <li data-rule="length">At least 8 characters</li>
+          <li data-rule="uppercase">Contains an uppercase letter</li>
+          <li data-rule="number">Includes a number</li>
+          <li data-rule="special">Has a special character (!@#$%)</li>
+        </ul>
+        <button type="submit">Create Account</button>
+      </form>
+    </section>
+
+    <section id="goal" class="card">
+      <h2>University &amp; SAT Goals</h2>
+      <form id="goalForm" class="form">
+        <label>
+          Target University
+          <input type="text" id="targetUniversity" placeholder="e.g., MIT" required />
+        </label>
+        <label>
+          Target SAT Score
+          <input type="number" id="targetSat" placeholder="1550" min="400" max="1600" required />
+        </label>
+        <label>
+          Most Recent SAT Score
+          <input type="number" id="currentSat" placeholder="1450" min="400" max="1600" required />
+        </label>
+        <button type="submit">Update Goal</button>
+      </form>
+      <div id="goalSummary" class="summary hidden">
+        <h3>Current Plan</h3>
+        <p><strong>University:</strong> <span data-field="university">—</span></p>
+        <p><strong>Target SAT:</strong> <span data-field="target">—</span></p>
+        <p><strong>Latest SAT:</strong> <span data-field="current">—</span></p>
+        <p class="progress" data-field="progress">Progress details will appear here.</p>
+      </div>
+    </section>
+
+    <section id="satTracker" class="card">
+      <h2>SAT Score Tracker</h2>
+      <form id="trackerForm" class="form inline">
+        <input type="date" id="scoreDate" required />
+        <input type="number" id="scoreValue" placeholder="SAT Score" min="400" max="1600" required />
+        <button type="submit">Add Score</button>
+      </form>
+      <div class="tracker-grid" id="scoreList"></div>
+    </section>
+
+    <section id="mockTests" class="card">
+      <h2>SAT Mock Tests</h2>
+      <form id="mockForm" class="form inline">
+        <input type="text" id="mockTitle" placeholder="Mock Test Name" required />
+        <input type="date" id="mockDate" required />
+        <button type="submit">Schedule</button>
+      </form>
+      <ul id="mockList" class="list"></ul>
+    </section>
+
+    <section id="extracurricular" class="card">
+      <h2>Extracurricular Activities</h2>
+      <form id="activityForm" class="form inline">
+        <input type="text" id="activityName" placeholder="Activity" required />
+        <input type="text" id="activityImpact" placeholder="Impact / Role" required />
+        <button type="submit">Add Activity</button>
+      </form>
+      <ul id="activityList" class="list"></ul>
+    </section>
+
+    <section id="documents" class="card">
+      <h2>CV &amp; Personal Statement Review</h2>
+      <p>Upload your CV and personal statement drafts to receive tailored feedback.</p>
+      <form id="documentForm" class="form">
+        <label>
+          CV (PDF)
+          <input type="file" accept="application/pdf" />
+        </label>
+        <label>
+          Personal Statement (PDF)
+          <input type="file" accept="application/pdf" />
+        </label>
+        <textarea id="documentNotes" rows="4" placeholder="What would you like reviewed?"></textarea>
+        <button type="button" id="documentSubmit">Send for Review</button>
+      </form>
+      <p id="documentStatus" class="status hidden">Your documents are queued for review.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Top Student Helper. Aim high and stay consistent!</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
